@@ -1,0 +1,16 @@
+# Node / React build & dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Java / Maven / IntelliJ build files
+target/
+lims/target/
+.idea/
+lims/.idea/
+*.iml
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
